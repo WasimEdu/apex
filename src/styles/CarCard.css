@@ -1,16 +1,19 @@
 .feature-card {
-  background-color: white;
+  background-color: #fff;
   border-radius: 1.25rem;
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
-  padding: 2rem;
-  animation: fadeIn 1s ease;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  padding: 1.5rem;
+  animation: fadeIn 0.8s ease;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
   text-align: left;
+  display: flex;
+  flex-direction: column;
+  height: 100%; /* ✅ makes all cards uniform */
 }
 
 .feature-card:hover {
-  transform: translateY(-6px) scale(1.02);
-  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.1);
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.12);
 }
 
 .feature-icon {
@@ -18,33 +21,51 @@
   height: 180px;
   object-fit: cover;
   border-radius: 0.75rem;
-  margin-bottom: 1.2rem;
+  margin-bottom: 1rem;
 }
 
 .feature-card h3 {
-  font-size: 1.5rem;
+  font-size: 1.3rem;
   color: #2563eb;
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.4rem;
+  font-weight: 700;
 }
 
 .feature-card p {
-  font-size: 1rem;
+  font-size: 0.95rem;
   color: #4b5563;
-  line-height: 1.6;
+  line-height: 1.5;
+  flex-grow: 1; /* ✅ pushes Know More button to bottom */
 }
 
-.btn-know-more {
+.know-more-btn {
   display: inline-block;
   margin-top: 1rem;
-  padding: 0.6rem 1.2rem;
-  background: #2563eb;
+  padding: 0.65rem 1.4rem;
+  background: linear-gradient(135deg, #2563eb, #1e40af);
   color: #fff;
-  border-radius: 0.5rem;
+  border-radius: 0.6rem;
   text-decoration: none;
   font-weight: 600;
-  transition: background 0.3s ease;
+  text-align: center;
+  transition: all 0.25s ease;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
 }
 
-.btn-know-more:hover {
-  background: #1e40af;
+.know-more-btn:hover {
+  background: linear-gradient(135deg, #1e40af, #2563eb);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(30, 64, 175, 0.4);
+}
+
+/* Smooth fade animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }

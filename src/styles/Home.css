@@ -1,23 +1,47 @@
+/* Cars Section */
 .cars-section {
-  padding: 3rem 2rem;  
+  padding: 4rem 2rem;
   background-color: #f9fafb;
   color: #1f2937;
   text-align: center;
 }
 
-
-.car-heading {
-  font-size: 2.25rem;   
+.cars-heading {
+  font-size: 2.5rem;
   font-weight: 700;
-  margin-bottom: 4rem;  
+  margin-bottom: 3rem;
   color: #111827;
-  text-align: center;
 }
 
+/* Cars Grid */
 .cars-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 2.5rem;
+  gap: 2rem; /* ✅ reduced gap for balance */
   max-width: 1200px;
   margin: 0 auto;
+  justify-items: center; /* ✅ centers cards in their grid cell */
 }
+
+/* View All Button */
+.view-all-container {
+  margin-top: 2.5rem;
+}
+
+.view-all-btn {
+  display: inline-block;
+  padding: 12px 28px;
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: white;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 1rem;
+  text-decoration: none;
+  transition: all 0.25s ease-in-out;
+  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.4);
+}
+
+.view-all-btn:hover {
+  background: linear-gradient(135deg, #1e40af, #2563eb);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(30, 

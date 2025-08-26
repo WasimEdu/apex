@@ -1,0 +1,23 @@
+/* src/styles/Cars.css */
+
+.cars-page {
+  padding: 3rem 2rem;
+  background-color: #f9fafb;
+  min-height: 100vh;
+}
+
+.cars-page-heading {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #111827;
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.cars-page-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+  max-width: 1300px;
+  margin: 0 auto;
+}
