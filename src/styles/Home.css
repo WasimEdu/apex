@@ -1,0 +1,23 @@
+.cars-section {
+  padding: 3rem 2rem;  
+  background-color: #f9fafb;
+  color: #1f2937;
+  text-align: center;
+}
+
+
+.car-heading {
+  font-size: 2.25rem;   
+  font-weight: 700;
+  margin-bottom: 4rem;  
+  color: #111827;
+  text-align: center;
+}
+
+.cars-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
